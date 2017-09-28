@@ -17,9 +17,9 @@ We splitsen de community in disciplines. Dit is een kunstmatige verdeling, voor 
      - Motivator
      - Moderatie
 - Developer
-     -Engine development
-     -Tool development
-     -Documentatie
+     - Engine development
+     - Tool development
+     - Documentatie
 -Stakeholders
      - Experts
      - P.R. medewerkers.
