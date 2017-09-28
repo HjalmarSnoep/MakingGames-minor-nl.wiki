@@ -1,4 +1,4 @@
-Rollen en verantwoordelijkheden
+ # Rollen en verantwoordelijkheden
 Rol | verantwoordelijkheden
 --- | ---
 coordinator | coordinatie van fringe-tasks als documentatie, code examples en gallery.
