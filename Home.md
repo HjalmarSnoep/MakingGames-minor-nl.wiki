@@ -8,5 +8,6 @@ Door deze ontwikkelingen ontstaan games niet langer als gevolg van een individue
 De techniek zal dit in steeds toenemende mate ondersteunen en doet dit nu al aan de hand van impromptu oplossingen. 
 
 ## USP's
-- MakingGames biedt een structuur voor deze community-effort om een game te maken, van idee tot 'polish'.
+- MakingGames biedt een structuur voor deze community-effort om een willekeurige game te maken, van idee tot 'polish'.
 - MakingGames biedt eenieder de gelegenheid om binnen deze community zijn of haar favoriete rol(len) te vinden.
+- MakingGames biedt de community voor iedere creatieve uiting op game gebied, en overstijgt daarbij bewust techniek, kunstdisciplines , subculturen en genres
