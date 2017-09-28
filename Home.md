@@ -9,8 +9,9 @@ De techniek zal dit in steeds toenemende mate ondersteunen en doet dit nu al aan
 
 ## USP's
 - MakingGames biedt een structuur voor deze community-effort om een willekeurige game te maken, van idee tot 'polish'.
-- MakingGames biedt eenieder de gelegenheid om binnen deze community zijn of haar favoriete [rol(len)] te vinden.
+- MakingGames biedt eenieder de gelegenheid om binnen deze community zijn of haar favoriete [rol(len)] te vinden. Te ontdekken in welke rol jij voor een willekeurig project van de grootste waarde kunt zijn. Het vinden van je [niche]
 - MakingGames biedt de [community] voor iedere creatieve uiting op game gebied, en overstijgt daarbij bewust techniek, kunstdisciplines , subculturen en genres
 
 [rol(len)]:<https://github.com/HjalmarSnoep/MakingGames-minor-nl/wiki/developer---roles>
 [community]:<https://github.com/HjalmarSnoep/MakingGames-minor-nl/wiki/community-roles>
+[niche]: <https://github.com/HjalmarSnoep/MakingGames-minor-nl/wiki/Waarde-voor-(beginnende)-developers>
