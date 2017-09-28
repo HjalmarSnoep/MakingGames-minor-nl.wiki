@@ -7,18 +7,19 @@ We splitsen de community in disciplines. Dit is een kunstmatige verdeling, voor 
      - illustration
      - story
 - Design
--- rules
--- balancing
--- emergence
+     - rules
+     - balancing
+     - emergence
+     - flow
 - Community
--- Hospitality
--- Loyalty program
--- Motivator
--- Moderatie
+     - Hospitality
+     - Loyalty program
+     - Motivator
+     - Moderatie
 - Developer
---Engine development
---Tool development
---Documentatie
+     -Engine development
+     -Tool development
+     -Documentatie
 -Stakeholders
--- Experts
--- P.R. medewerkers.
+     - Experts
+     - P.R. medewerkers.
