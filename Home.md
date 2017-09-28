@@ -9,3 +9,4 @@ De techniek zal dit in steeds toenemende mate ondersteunen en doet dit nu al aan
 
 ## USP's
 - MakingGames biedt een structuur voor deze community-effort om een game te maken, van idee tot 'polish'.
+- MakingGames biedt eenieder de gelegenheid om binnen deze community zijn of haar favoriete rol(len) te vinden.
