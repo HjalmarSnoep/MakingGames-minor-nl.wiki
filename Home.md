@@ -3,7 +3,8 @@ Een start van een mogelijke minor-opleiding van MakingGames  op Windesheim Flevo
 
 ## Visie
 ### It takes a village to raise a game.
-In het ontwikkelende landschap van gameDevelopment is er een verschuiving te zijn van het soort development en de interdisciplinaire samenwerking, vaak op afstand, alsmede de rolverdeling voor gameprojecten. (bewijs volgt later) Door deze ontwikkelingen ontstaan games niet langer als gevolg van een individuele effort, maar door een community-effort.
+In het ontwikkelende landschap van gameDevelopment is er een verschuiving te zien van het soort development en de interdisciplinaire samenwerking, vaak op afstand, alsmede de rolverdeling voor voor zowel grotere als kleinere gameprojecten. (bewijs volgt later).   
+Door deze ontwikkelingen ontstaan games niet langer als gevolg van een individuele effort, maar door een community-effort.
 De techniek zal dit in steeds toenemende mate ondersteunen en doet dit nu al aan de hand van impromptu oplossingen. 
 
 ## USP's
