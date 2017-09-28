@@ -1,4 +1,4 @@
-# MakingGames-minor-nl
+# MakingGames-minor-nl(WIP)
 Een start van een mogelijke minor-opleiding van MakingGames  op Windesheim Flevoland en mogelijk andere scholen.
 
 ## Visie
