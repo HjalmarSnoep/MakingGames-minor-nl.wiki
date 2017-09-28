@@ -1,11 +1,11 @@
 We splitsen de community in disciplines. Dit is een kunstmatige verdeling, voor de duidelijkheid. Je kunt meerdere disciplines ontwikkelen (graag zelfs) en binnen een discipline meerdere rollen uitproberen.
 
 - Art
--- music
--- animation
--- 3D
--- illustration
--- story
+     - music
+     - animation
+     - 3D
+     - illustration
+     - story
 - Design
 -- rules
 -- balancing
